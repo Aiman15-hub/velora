@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="VÉLORA — A fictional luxury fashion e-commerce website concept designed and developed by AYNUR Studio.">
+  <meta name="theme-color" content="#080808">
+
+  <title>VÉLORA | Elegance Beyond Ordinary</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+
+    <a href="#home" class="logo">VÉLORA<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#shop">Collection</a>
+      <a href="#story">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+
+      <button class="wishlist-nav-button" id="openWishlist">
+        WISHLIST (<span id="wishlistCount">0</span>)
+      </button>
+
+      <button class="bag-button" id="openBag" aria-label="Open shopping bag">
+        BAG (<span id="bagCount">0</span>)
+      </button>
+
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+    </div>
+  </header>
+
+  <div class="concept-banner">
+    <span>STUDIO CONCEPT</span>
+    <p>
+      An imagined luxury e-commerce experience by AYNUR Studio.
+      Products and checkout are for demonstration only.
+    </p>
+  </div>
+
+  <main>
+
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+        <p class="eyebrow">THE ART OF REFINED LIVING</p>
+
+        <h1>
+          Elegance Beyond <em>Ordinary.</em>
+        </h1>
+
+        <p class="hero-description">
+          Discover a world where timeless sophistication meets
+          contemporary expression.
+        </p>
+
+        <a href="#shop" class="gold-button">
+          EXPLORE COLLECTION
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>EST. MMXXVI</span>
+        <span>AN EXPRESSION OF ELEGANCE</span>
+        <span>SCROLL TO DISCOVER ↓</span>
+      </div>
+
+    </section>
+
+    <section class="shop section" id="shop">
+
+      <div class="section-heading">
+        <p class="eyebrow">DISCOVER VÉLORA</p>
+        <h2>The Collection</h2>
+        <p>Curated pieces. Timeless expressions.</p>
+      </div>
+
+      <div class="shop-toolbar">
+
+        <input
+          type="search"
+          id="productSearch"
+          placeholder="Search the collection..."
+          aria-label="Search products"
+        >
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="dresses">Dresses</button>
+          <button class="filter-btn" data-filter="evening">Evening Wear</button>
+          <button class="filter-btn" data-filter="essentials">Essentials</button>
+        </div>
+
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <!-- PRODUCT 1 -->
+        <article class="product-card"
+          data-name="The Noir Dress"
+          data-category="dresses"
+          data-price="8490">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&q=85"
+              alt="Elegant black fashion dress"
+              loading="lazy"
+            >
+
+            <span class="product-label">BESTSELLER</span>
+
+            <button class="wishlist-button" aria-label="Add The Noir Dress to wishlist" aria-pressed="false">♡</button>
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">DRESSES</p>
+            <h3>The Noir Dress</h3>
+            <p class="product-price">₹8,490</p>
+            <a class="details-button" href="product.html?product=the-noir-dress">VIEW DETAILS</a>
+            <button class="add-button">ADD TO BAG</button>
+          </div>
+
+        </article>
+
+        <!-- PRODUCT 2 -->
+        <article class="product-card"
+          data-name="Midnight Elegance"
+          data-category="evening"
+          data-price="12990">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=85"
+              alt="Luxury evening fashion outfit"
+              loading="lazy"
+            >
+
+            <button class="wishlist-button" aria-label="Add Midnight Elegance to wishlist" aria-pressed="false">♡</button>
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">EVENING WEAR</p>
+            <h3>Midnight Elegance</h3>
+            <p class="product-price">₹12,990</p>
+            <a class="details-button" href="product.html?product=midnight-elegance">VIEW DETAILS</a>
+            <button class="add-button">ADD TO BAG</button>
+          </div>
+
+        </article>
+
+        <!-- PRODUCT 3 -->
+        <article class="product-card"
+          data-name="The Sculpted Blazer"
+          data-category="essentials"
+          data-price="9990">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85"
+              alt="Contemporary tailored fashion"
+              loading="lazy"
+            >
+
+            <button class="wishlist-button" aria-label="Add The Sculpted Blazer to wishlist" aria-pressed="false">♡</button>
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">ESSENTIALS</p>
+            <h3>The Sculpted Blazer</h3>
+            <p class="product-price">₹9,990</p>
+            <a class="details-button" href="product.html?product=the-sculpted-blazer">VIEW DETAILS</a>
+            <button class="add-button">ADD TO BAG</button>
+          </div>
+
+        </article>
+
+        <!-- PRODUCT 4 -->
+        <article class="product-card"
+          data-name="Golden Hour Gown"
+          data-category="dresses"
+          data-price="15990">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1782787231431-0f796f07d1aa?auto=format&fit=crop&fm=jpg&q=85&w=900"
+              alt="Elegant luxury evening gown"
+              loading="lazy"
+            >
+
+            <button class="wishlist-button" aria-label="Add Golden Hour Gown to wishlist" aria-pressed="false">♡</button>
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">DRESSES</p>
+            <h3>Golden Hour Gown</h3>
+            <p class="product-price">₹15,990</p>
+            <a class="details-button" href="product.html?product=golden-hour-gown">VIEW DETAILS</a>
+            <button class="add-button">ADD TO BAG</button>
+          </div>
+
+        </article>
+
+        <!-- PRODUCT 5 -->
+        <article class="product-card"
+          data-name="The Classic Edit"
+          data-category="essentials"
+          data-price="6990">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+              alt="Modern everyday fashion"
+              loading="lazy"
+            >
+
+            <button class="wishlist-button" aria-label="Add The Classic Edit to wishlist" aria-pressed="false">♡</button>
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">ESSENTIALS</p>
+            <h3>The Classic Edit</h3>
+            <p class="product-price">₹6,990</p>
+            <a class="details-button" href="product.html?product=the-classic-edit">VIEW DETAILS</a>
+            <button class="add-button">ADD TO BAG</button>
+          </div>
+
+        </article>
+
+        <!-- PRODUCT 6 -->
+        <article class="product-card"
+          data-name="After Dark"
+          data-category="evening"
+          data-price="11990">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=85"
+              alt="Luxury evening fashion look"
+              loading="lazy"
+            >
+
+            <button class="wishlist-button" aria-label="Add After Dark to wishlist" aria-pressed="false">♡</button>
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">EVENING WEAR</p>
+            <h3>After Dark</h3>
+            <p class="product-price">₹11,990</p>
+            <a class="details-button" href="product.html?product=after-dark">VIEW DETAILS</a>
+            <button class="add-button">ADD TO BAG</button>
+          </div>
+
+        </article>
+
+      </div>
+
+      <p class="empty-results" id="emptyResults" hidden>
+        No pieces found. Try another search.
+      </p>
+
+    </section>
+
+    <!-- RECENTLY VIEWED PRODUCTS -->
+
+    <section class="recently-viewed section" id="recentlyViewedSection" hidden>
+
+      <div class="section-heading">
+        <p class="eyebrow">A SECOND LOOK</p>
+        <h2>Recently Viewed</h2>
+        <p>Pieces that caught your attention.</p>
+      </div>
+
+      <div class="product-grid" id="recentlyViewedGrid"></div>
+
+    </section>
+
+    <section class="story section" id="story">
+      <p class="eyebrow">THE VÉLORA PHILOSOPHY</p>
+
+      <h2>
+        Style is temporary.<br>
+        <em>Elegance is eternal.</em>
+      </h2>
+
+      <p>
+        We believe true luxury lives in the details —
+        in thoughtful design, quiet confidence and
+        the freedom to express yourself.
+      </p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">YOUR JOURNEY BEGINS HERE</p>
+
+      <h2>
+        Discover Your <em>Elegance.</em>
+      </h2>
+
+      <a href="#shop" class="gold-button">
+        EXPLORE THE COLLECTION
+      </a>
+    </section>
+
+  </main>
+
+  <!-- WISHLIST OVERLAY -->
+  <div class="wishlist-overlay" id="wishlistOverlay"></div>
+
+  <!-- WISHLIST DRAWER -->
+  <aside
+    class="wishlist-drawer"
+    id="wishlistDrawer"
+    aria-label="Wishlist"
+    aria-hidden="true"
+  >
+
+    <div class="wishlist-header">
+      <h2>Your Wishlist ♡</h2>
+      <button id="closeWishlist" aria-label="Close wishlist">✕</button>
+    </div>
+
+    <div class="wishlist-items" id="wishlistItems">
+      <p class="empty-wishlist">Your wishlist is currently empty.</p>
+    </div>
+
+    <p class="wishlist-note">
+      Your favourite pieces, saved in one place.
+    </p>
+
+  </aside>
+
+  <!-- SHOPPING BAG OVERLAY -->
+  <div class="bag-overlay" id="bagOverlay"></div>
+
+  <aside
+    class="bag-drawer"
+    id="bagDrawer"
+    aria-label="Shopping bag"
+    aria-hidden="true"
+  >
+
+    <div class="bag-header">
+      <h2>Your Shopping Bag</h2>
+      <button id="closeBag" aria-label="Close shopping bag">✕</button>
+    </div>
+
+    <div class="bag-items" id="bagItems">
+      <p class="empty-bag">Your bag is currently empty.</p>
+    </div>
+
+    <div class="bag-footer">
+      <div class="bag-total">
+        <span>Subtotal</span>
+        <strong id="bagTotal">₹0</strong>
+      </div>
+
+      <button class="checkout-button" id="checkoutButton">
+        VIEW DEMO CHECKOUT
+      </button>
+
+      <p>Demonstration only · No real orders or payments</p>
+    </div>
+
+  </aside>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button
+    id="backToTop"
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top"
+    title="Back to top">
+    ↑
+  </button>
+
+  <footer>
+
+    <a href="#home" class="logo">
+      VÉLORA<span>.</span>
+    </a>
+
+    <p class="concept-disclaimer">
+      VÉLORA is a fictional luxury fashion brand created by
+      AYNUR Studio as a website demonstration project.
+      All products, prices and checkout features are illustrative.
+      No real purchases, orders or deliveries are available.
+    </p>
+
+    <p>© 2026 VÉLORA. CONCEPT PROJECT.</p>
+
+    <p class="studio-credit">
+      DESIGNED & DEVELOPED BY AYNUR STUDIO.
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

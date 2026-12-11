@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Explore the VÉLORA luxury fashion collection.">
+
+  <title>Product Details | VÉLORA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+
+    <a href="index.html" class="logo">VÉLORA<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#shop">Collection</a>
+      <a href="index.html#story">Our Story</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="index.html#shop" class="bag-button">
+        BACK TO COLLECTION
+      </a>
+
+      <button class="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+      </button>
+    </div>
+
+  </header>
+
+  <!-- CONCEPT NOTICE -->
+  <div class="concept-banner">
+    <span>STUDIO CONCEPT</span>
+    <p>
+      An imagined luxury fashion experience by AYNUR Studio.
+      All products and prices are illustrative.
+    </p>
+  </div>
+
+  <!-- PRODUCT DETAILS -->
+  <main class="product-detail-page">
+
+    <a href="index.html#shop" class="back-link">
+      ← BACK TO COLLECTION
+    </a>
+
+    <div class="product-detail-layout">
+
+      <!-- PRODUCT IMAGE -->
+      <div class="product-detail-image">
+        <img
+          id="detailImage"
+          src=""
+          alt="VÉLORA fashion product"
+        >
+      </div>
+
+      <!-- PRODUCT INFORMATION -->
+      <div class="product-detail-info">
+
+        <p class="eyebrow" id="detailCategory">
+          VÉLORA COLLECTION
+        </p>
+
+        <h1 id="detailName">
+          Product Name
+        </h1>
+
+        <p class="detail-price" id="detailPrice">
+          ₹0
+        </p>
+
+        <div class="detail-divider"></div>
+
+        <p class="detail-description" id="detailDescription">
+          Discover the art of refined elegance.
+        </p>
+
+        <!-- SIZE SELECTION -->
+        <div class="size-section">
+
+          <p class="size-heading">SELECT SIZE</p>
+
+          <div class="size-options">
+            <button class="size-btn" data-size="S">S</button>
+            <button class="size-btn" data-size="M">M</button>
+            <button class="size-btn" data-size="L">L</button>
+            <button class="size-btn" data-size="XL">XL</button>
+          </div>
+
+          <p class="size-message" id="sizeMessage">
+            Please select a size.
+          </p>
+
+        </div>
+
+        <!-- ADD TO BAG -->
+        <button class="detail-add-button" id="detailAddButton">
+          ADD TO BAG
+        </button>
+
+        <p class="demo-note">
+          Demonstration product · No real orders or deliveries
+        </p>
+
+        <!-- PRODUCT INFORMATION -->
+        <div class="product-extra-info">
+
+          <div>
+            <span>COLLECTION</span>
+            <p>VÉLORA Signature Collection</p>
+          </div>
+
+          <div>
+            <span>DESIGN</span>
+            <p>Contemporary Luxury</p>
+          </div>
+
+          <div>
+            <span>PROJECT</span>
+            <p>AYNUR Studio Concept</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- YOU MAY ALSO LIKE -->
+    <section class="related-products section" id="relatedProductsSection">
+      <div class="section-heading">
+        <p class="eyebrow">DISCOVER MORE</p>
+        <h2>You May Also Like</h2>
+        <p>Explore more pieces from the VÉLORA collection.</p>
+      </div>
+
+      <div class="product-grid" id="relatedProductsGrid"></div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <a href="index.html" class="logo">
+      VÉLORA<span>.</span>
+    </a>
+
+    <p class="concept-disclaimer">
+      VÉLORA is a fictional luxury fashion brand created by
+      AYNUR Studio as a website demonstration project.
+      All products, prices and checkout features are illustrative.
+      No real purchases, orders or deliveries are available.
+    </p>
+
+    <p>© 2026 VÉLORA. CONCEPT PROJECT.</p>
+
+    <p class="studio-credit">
+      DESIGNED & DEVELOPED BY AYNUR STUDIO.
+    </p>
+
+  </footer>
+
+  <script src="product.js"></script>
+
+</body>
+</html>
